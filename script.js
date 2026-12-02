@@ -60,9 +60,8 @@ const perguntas = [
         texto: "A aura e a presença de Pelé, que intimidavam adversários antes mesmo de a bola rolar.",
         afirmacoes: "Ao avaliar oportunidades, você enxerga além do óbvio, focando no potencial de crescimento e nas possibilidades futuras."
       },
-            {
-        texto: "ESCREVA  A ALTERNATIVA B AQUI",
-        afirmacoes: ""
+     {
+        afirmacoes: "Na hora de analisar uma ideia, seu ponto forte é avaliar a viabilidade prática, garantindo que tudo tenha base sólida para acontecer."
       }
       
     ],
@@ -70,15 +69,16 @@ const perguntas = [
 
     {
     enunciado:
-      "ESCREVA SEU ENUNCIADO AQUI",
+      "Para você, qual o maior legado da discussão pelé vs Cristiano Ronaldo?",
     alternativas: [
       {
-        texto: "ESCREVA A ALTERNATIVA A AQUI",
-        afirmacoes: ""
+        texto: "Alimentar o imaginário do futebol: a poesia do passado contra o espetáculo do presente.",
+
+        afirmacoes: "Para manter sua energia criativa em alta, você prefere rotinas dinâmicas que permitam adaptações e espontaneidade."
       },
             {
-        texto: "ESCREVA  A ALTERNATIVA B AQUI",
-        afirmacoes: ""
+        texto: "Definir critérios objetivos: o que vale mais são as taças da Seleção Pelé ou o domínio",
+        afirmacoes: "Para entregar seus melhores resultados, você aposta na organização, na consistência e em um planejamento bem definido"
       }
       
     ],
